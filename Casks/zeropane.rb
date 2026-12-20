@@ -1,6 +1,6 @@
 cask "zeropane" do
-  version "0.2.5"
-  sha256 "f0a7eb0fcf119666b19a460fb28125f2c03e3d8a3c5e85f6a8222e8d8f79605b"
+  version "0.3.0"
+  sha256 "36418a3d588c5e51e35f54d2af033222acc93914e60af6ab463d18f98437519f"
 
   url "https://github.com/simosako/zeropane/releases/download/v#{version}/zeropane-#{version}-macos-universal.dmg"
   name "zeropane"
