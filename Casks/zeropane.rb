@@ -7,13 +7,13 @@ cask "zeropane" do
   desc "Lightweight, native macOS dual-pane file manager"
   homepage "https://github.com/simosako/zeropane"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "zeropane.app"
 
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/zeropane.app"]
+  postflight_steps do
+    run "/usr/bin/xattr",
+        args: ["-dr", "com.apple.quarantine", "{{appdir}}/zeropane.app"]
   end
 
   zap trash: [

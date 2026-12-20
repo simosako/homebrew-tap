@@ -24,4 +24,4 @@ brew uninstall --cask --zap zeropane
 
 ## Gatekeeper / Unsigned Build Notice
 
-`zeropane` is currently distributed with an ad-hoc code signature (without paid Apple Developer notarization). To avoid requiring manual `xattr` commands on every install or upgrade, `Casks/zeropane.rb` verifies the release `.dmg` SHA-256 checksum and clears `com.apple.quarantine` from `zeropane.app` in its `postflight` hook.
+`zeropane` is currently distributed with an ad-hoc code signature (without paid Apple Developer notarization). To avoid requiring manual `xattr` commands on every install or upgrade, `Casks/zeropane.rb` verifies the release `.dmg` SHA-256 checksum and clears `com.apple.quarantine` from `zeropane.app` in its `postflight_steps` hook.
