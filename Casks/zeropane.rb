@@ -1,9 +1,9 @@
 cask "zeropane" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.3.7"
-  sha256 arm:   "39099719956eb49d8cd6a24c7e49a08a4cba21fad21a2189392562c9a95a328d",
-         intel: "987cff6f176f66d703ae99e57772949dd9f7e5c719716a31197bc17c32e89f3f"
+  version "0.3.8"
+  sha256 arm:   "12cc9828f2f6b5ad10fd9f5e189e10b96087e20f436b5d94652956107d7807a6",
+         intel: "5294c6397fdcda71bf03fe32a0066de303297abc67edcb64a29c27abaf14c235"
 
   url "https://github.com/simosako/zeropane/releases/download/v#{version}/zeropane-#{version}-macos-#{arch}.dmg"
   name "zeropane"
